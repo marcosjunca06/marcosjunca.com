@@ -106,6 +106,7 @@
   .photo { margin: 16px 0 4px; max-width: 340px; padding: 6px; border: 1px solid var(--rule); background: var(--panel); }
   .photo img { display: block; width: 100%; height: auto; }
   .photo figcaption { margin-top: 8px; font: 500 10px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--faint); }
+  .photo.wide { grid-column: 2 / -1; margin-top: 10px; max-width: 100%; }
   .paper .name { font-family: var(--sans); font-weight: 500; font-size: 18px; line-height: 1.35; }
 
   footer { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
@@ -124,6 +125,7 @@
     main, footer { padding-left: 16px; padding-right: 16px; }
     .item { grid-template-columns: 1fr auto; }
     .item .desc { grid-column: 1 / -1; }
+    .photo.wide { grid-column: 1 / -1; }
     .probe { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -158,8 +160,13 @@
     <div class="head"><span class="ref">U1</span><h2>Hardware</h2><span class="rule"></span></div>
     <a class="item" href="https://senecta.ai">
       <span class="name">Senecta<span class="go">→</span></span>
-      <p class="desc">Co-founder &amp; CTO. <b>Home-care hardware.</b></p>
+      <p class="desc">Founder &amp; CTO. <b>Camera-free thermal AI safety sensors</b> for senior care facilities.</p>
       <span class="tag">2026</span>
+      <figure class="photo wide">
+        <img src="img/senecta-device-hero.webp" width="1920" height="1200" loading="lazy" decoding="async"
+             alt="A white triangular Senecta sensor mounted high in the corner of a room, with its cable running down the wall">
+        <figcaption>Fig. 1</figcaption>
+      </figure>
     </a>
   </section>
 
@@ -224,8 +231,8 @@
     <div class="head"><span class="ref">D1</span><h2>Academics</h2><span class="rule"></span></div>
     <div class="item">
       <span class="name">Imperial</span>
-      <p class="desc"><b>Computer Engineering</b>, Imperial College London.</p>
-      <span class="tag">Degree</span>
+      <p class="desc"><b>MEng Computing</b>, Imperial College London. Dropped out to build Senecta full-time.</p>
+      <span class="tag">Dropped out</span>
     </div>
     <div class="item">
       <span class="name">IB Diploma</span>
@@ -252,7 +259,7 @@
         <figure class="photo">
           <img src="img/siblings.jpg" width="800" height="1066" loading="lazy" decoding="async"
                alt="A selfie of Marcos on a city street, with a cyclist behind him">
-          <figcaption>Fig. 1</figcaption>
+          <figcaption>Fig. 2</figcaption>
         </figure>
       </div>
       <span class="tag"></span>
